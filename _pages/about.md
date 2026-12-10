@@ -3,6 +3,22 @@ permalink: /about/
 title: "About"
 ---
 
-Tempor velit sint sunt ipsum tempor enim ad qui ullamco. Est dolore anim ad velit duis dolore minim sunt aliquip amet commodo labore. Ut eu pariatur aute ea aute excepteur laborum. Esse ea esse excepteur minim mollit qui cillum excepteur ex dolore magna. Labore deserunt fugiat incididunt incididunt sint ea. Consequat dolore aute laboris quis proident quis non et est consectetur ex eiusmod sit culpa.
+Hi, I'm Siu Ka Chun, Marcus. I study Accounting and Finance at the
+University of Hong Kong. I use R to clean financial data,
+run regressions and build prediction models.
 
-Cupidatat ea do et in excepteur in. Ad nostrud ut est esse eu duis ea sunt eiusmod. Aliquip tempor veniam sint elit fugiat. Velit incididunt laboris amet incididunt labore dolore irure velit excepteur commodo deserunt laborum. Consectetur eu fugiat veniam veniam Lorem labore magna eiusmod. Ea occaecat reprehenderit pariatur consectetur minim labore ut aliquip.
+## Projects
+
+### Internal Control Weaknesses, Restatements, and Analyst Forecasts
+R | tidyverse | logistic regression | WRDS data
+
+- Group project (ACCT 3112) on US firms, 2005-2023
+- Firms with material weaknesses show more earnings management,
+  less accurate analyst forecasts and stronger market reactions
+- Restatement prediction model: test AUC 0.74 for serious (Big R)
+  restatements
+- https://marcussiu3190-pixel.github.io/Analyzing-Internal-Control-Weaknesses-Restatements-and-Analyst-Forecasts/
+  
+## Education
+
+**The University of Hong Kong**, BBA(Acc&Fin), 2022-2027
