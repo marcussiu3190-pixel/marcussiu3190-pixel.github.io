@@ -18,7 +18,7 @@ R | tidyverse | logistic regression | WRDS data
   less accurate analyst forecasts and stronger market reactions
 - Restatement prediction model: test AUC 0.74 for serious (Big R)
   restatements
-- https://marcussiu3190-pixel.github.io/Analyzing-Internal-Control-Weaknesses-Restatements-and-Analyst-Forecasts/
+- Live report | Code on GitHub
 
 ## Education
 
